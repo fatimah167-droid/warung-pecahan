@@ -1,0 +1,6 @@
+{
+  "name": "Emak ke Warung: Bilangan Bulat",
+  "description": "Game edukasi matematika SD interaktif bertema Disuruh Emak ke Warung untuk belajar garis bilangan dan operasi bilangan bulat positif, nol, dan negatif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
